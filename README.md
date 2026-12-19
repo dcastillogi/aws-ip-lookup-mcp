@@ -4,11 +4,9 @@
 
 ### 1. Clone the repository
 
-Clone only the `mcp` folder from the repository:
-
 ```bash
-git clone https://github.com/dcastillogi/aws-ip-lookup-tool.git
-cd aws-ip-lookup-tool/mcp
+git clone https://github.com/dcastillogi/aws-ip-lookup-mcp.git
+cd aws-ip-lookup-mcp
 ```
 
 ### 2. Install uv
@@ -39,7 +37,7 @@ Add the MCP server configuration:
       "command": "/Users/username/.local/bin/uv",
       "args": [
         "--directory", 
-        "/full/path/to/aws-ip-lookup-tool/mcp",
+        "/full/path/to/aws-ip-lookup-mcp",
         "run", 
         "aws-ip-lookup-tool.py"
       ]
@@ -48,7 +46,7 @@ Add the MCP server configuration:
 }
 ```
 
-Replace `/full/path/to/aws-ip-lookup-tool/mcp` with the actual path where you cloned the project.
+Replace `/full/path/to/aws-ip-lookup-mcp` with the actual path where you cloned the project.
 
 ### 5. Restart Claude Desktop
 
